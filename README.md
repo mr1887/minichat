@@ -81,16 +81,22 @@ Hệ thống được tổ chức theo **Repository Pattern** kết hợp **Serv
 │
 └── .gitignore
 ```
-Hướng dẫn Cài đặt & Chạy dự án (Getting Started)
-1. Yêu cầu hệ thống (Prerequisites)
-Hãy đảm bảo máy bạn đã cài đặt sẵn:
+## 🚀 Hướng dẫn Cài đặt & Chạy dự án (Getting Started)
 
-Python 3.9+
+### 1. Yêu cầu hệ thống (Prerequisites)
 
-MongoDB (Hoặc sử dụng MongoDB Atlas)
+| Thành phần | Phiên bản / Yêu cầu |
+| :--- | :--- |
+| **Python** | 3.9+ |
+| **MongoDB** | Bản Community hoặc MongoDB Atlas |
+| **Redis** | Đang chạy ở cổng mặc định (`6379`) |
 
-Redis
+---
 
+### 2. Thiết lập môi trường (Setup)
+Tải mã nguồn về máy và di chuyển vào thư mục dự án:
+git clone <URL-repository-của-bạn>
+cd <Tên-thư-mục-dự-án>
 2. Thiết lập môi trường (Setup)
 Clone repository về máy của bạn:
 
@@ -141,5 +147,7 @@ Tài liệu API (Swagger UI): http://localhost:8000/docs
 
 Tài liệu API (ReDoc): http://localhost:8000/redoc
 
-🤝 Tác giả (Author)
+Tác giả 
 Mr. 1887
+
+
