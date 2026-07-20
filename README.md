@@ -1,8 +1,8 @@
-# 🚀 Real-time Web Chat Mini API
+# Real-time Web Chat Mini API
 
 Một hệ thống Backend mạnh mẽ và mở rộng dành cho ứng dụng trò chuyện trực tuyến (Web Chat) thời gian thực. Dự án được xây dựng với kiến trúc phân lớp (Layered Architecture), tối ưu hóa luồng dữ liệu cho các ứng dụng yêu cầu độ trễ thấp bằng cách tận dụng sức mạnh của WebSockets và cơ sở dữ liệu NoSQL.
 
-## ✨ Tính năng nổi bật (Key Features)
+##  Tính năng nổi bật (Key Features)
 
 - **Giao tiếp thời gian thực (Real-time):** Quản lý kết nối và truyền tải tin nhắn tức thời thông qua WebSockets.
 - **Kiến trúc rõ ràng (Clean Architecture):** Phân tách logic triệt để giữa Routers, Services, Repositories và Models, giúp dễ dàng bảo trì và mở rộng hệ thống.
@@ -10,7 +10,7 @@ Một hệ thống Backend mạnh mẽ và mở rộng dành cho ứng dụng tr
 - **Xác thực bảo mật (Authentication):** Đăng ký/Đăng nhập an toàn với JWT (JSON Web Tokens) và middleware bảo vệ các endpoints.
 - **Quản lý phiên & Caching:** Tích hợp Redis để xử lý rate limiting và tối ưu hóa trạng thái người dùng (Presences).
 
-## 🛠 Công nghệ sử dụng (Tech Stack)
+##  Công nghệ sử dụng (Tech Stack)
 
 - **Ngôn ngữ:** Python 3.9+
 - **Framework:** FastAPI
@@ -20,7 +20,7 @@ Một hệ thống Backend mạnh mẽ và mở rộng dành cho ứng dụng tr
 - **Xác thực:** PyJWT, Passlib
 - **Data Validation:** Pydantic
 
-## 📂 Cấu trúc dự án (Project Structure)
+##  Cấu trúc dự án (Project Structure)
 
 Hệ thống được tổ chức theo **Repository Pattern** kết hợp **Service Layer**:
 
@@ -80,7 +80,7 @@ Hệ thống được tổ chức theo **Repository Pattern** kết hợp **Serv
 │   └── main.py             # Entry-point khởi chạy server
 │
 └── .gitignore
-```text
+```
 Hướng dẫn Cài đặt & Chạy dự án (Getting Started)
 1. Yêu cầu hệ thống (Prerequisites)
 Hãy đảm bảo máy bạn đã cài đặt sẵn:
